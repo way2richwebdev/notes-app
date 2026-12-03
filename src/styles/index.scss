@@ -1,0 +1,25 @@
+@use '_vars' as *;
+@use 'reset';
+
+body {
+  font-family: $font-family;
+  font-size: $fs-base;
+  font-weight: $fw-regular;
+  background-color: $bg-primary;
+  color: $text-primary;
+}
+
+.button{
+  display: inline-block;
+  background: $button-primary;
+  transition: 0.4s;
+  color: $text-white;
+  padding: 12px 18px;
+  border-radius: $button-border;
+  font-weight: $fw-semibold;
+  font-size: $fs-sm;
+
+  &:hover{
+    background: $button-hover;
+  }
+}
