@@ -3,6 +3,7 @@ import LocationLabel from "./LocationLabel/LocationLabel";
 import NotesNavigation from "./NotesNavigation/NotesNavigation";
 import Logo from "./Logo/Logo";
 import styles from './Sidebar.module.scss';
+import NotesTags from "./NotesTags/NotesTags";
 
 const Sidebar = () => {
   return (
@@ -12,6 +13,7 @@ const Sidebar = () => {
         <LocationLabel label="Your workspace"/>
         <AddNoteButton/>
         <NotesNavigation/>
+        <NotesTags/>
       </div>
     </div>
   )
