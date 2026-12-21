@@ -1,4 +1,4 @@
-@use '_vars' as *;
+@use 'vars' as *;
 @use 'reset';
 
 body {
@@ -7,7 +7,6 @@ body {
   font-weight: $fw-regular;
   background-color: $bg-primary;
   color: $text-primary;
-<<<<<<< HEAD
 }
 
 .button{
@@ -23,6 +22,4 @@ body {
   &:hover{
     background: $button-hover;
   }
-=======
->>>>>>> 02d9a3df0531fcab76fb327d56a6c4ddfe4c5cb4
 }

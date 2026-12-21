@@ -1,0 +1,32 @@
+.notesNavigationListItem{
+    display: flex;
+    padding: 12px;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.4s;
+
+    &:hover{
+        color: $accent-primary;
+    }
+}
+
+.notesNavigation{
+    margin-top: 20px;
+    font-size: $fs-sm;
+    color: $text-secondary;
+    transition: 0.4s;
+}
+
+.notesNavigationListItemQuantity{
+    margin-left: 15px;
+}
+
+.notesNavigationListItemActive{
+    display: flex;
+    padding: 12px;
+    color: $accent-primary;
+    background: $bg-active;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.4s;
+}
