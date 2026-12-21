@@ -1,0 +1,47 @@
+.noteCard{
+    width: 326px;
+    border-radius: 16px;
+    background: $bg-active;
+    padding: 20px;
+    min-height: 192px;
+    margin-left: 20px;
+    margin-top: 24px;
+}
+
+.noteCardTitle{
+    font-size: $fs-lg;
+    font-weight: $fw-semibold;
+    color: $text-primary;
+}
+
+.noteCardContent{
+    font-size: $fs-sm;
+    color: $text-muted;
+    margin-top: 8px;
+}
+
+.noteCardInfo{
+    display: flex;
+    color: $text-muted;
+    font-size: $fs-xs;
+    margin-top: 12px;
+}
+
+.noteCardInfoItem{
+    position: relative;
+
+    &:not(:first-child){
+        margin-left: 15px;
+
+        &::before{
+            content: '';
+            position: absolute;
+            left: -8px;
+            top: 8px;
+            width: 2px;
+            height: 2px;
+            background: $text-muted;
+            border-radius: 50%;
+        }
+    }
+}
