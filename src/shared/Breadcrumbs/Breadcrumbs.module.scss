@@ -1,0 +1,19 @@
+.breadcrumbs{
+    display: flex;
+    font-size: $fs-sm;
+    color: $text-muted;
+}
+
+.breadcrumbsItem{
+    position: relative;
+
+    &:not(:first-child){
+        margin-left: 15px;
+
+        &::before{
+            content: '/';
+            position: absolute;
+            left: -9px;
+        }
+    }
+}

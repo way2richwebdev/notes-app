@@ -1,3 +1,4 @@
+import styles from './Layout.module.scss'
 import Sidebar from "./Sidebar/Sidebar"
 
 type Layout = {
@@ -6,7 +7,7 @@ type Layout = {
 
 const Layout = ({children}: Layout) => {
   return (
-    <div className="layout">
+    <div className={styles.layout}>
       <Sidebar/>
       {children}
     </div>

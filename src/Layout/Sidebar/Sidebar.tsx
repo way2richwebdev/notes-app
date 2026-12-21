@@ -10,7 +10,7 @@ const Sidebar = () => {
     <div className={styles.sidebar}>
       <Logo/>
       <div className="sidebarMain">
-        <LocationLabel label="Your workspace"/>
+        <LocationLabel label="YOUR WORKSPACE"/>
         <AddNoteButton/>
         <NotesNavigation/>
         <NotesTags/>
