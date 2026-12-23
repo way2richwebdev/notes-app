@@ -8,7 +8,7 @@ import type { NotesNavigationType } from "../../types/NotesNavigationType";
 
 type Sidebar = {
   notesActiveNavigationTab: NotesNavigationType;
-  setNotesActiveNavigationTab: React.Dispatch<React.SetStateAction<NotesNavigationType>>;
+  setNotesActiveNavigationTab: (tab: NotesNavigationType) => void;
 }
 
 const Sidebar = ({ notesActiveNavigationTab, setNotesActiveNavigationTab }: Sidebar) => {

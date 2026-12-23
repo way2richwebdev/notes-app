@@ -5,7 +5,7 @@ import Sidebar from "./Sidebar/Sidebar"
 type Layout = {
   children: React.ReactNode
   notesActiveNavigationTab: NotesNavigationType;
-  setNotesActiveNavigationTab: React.Dispatch<React.SetStateAction<NotesNavigationType>>;
+  setNotesActiveNavigationTab: (tab: NotesNavigationType) => void;
 }
 
 const Layout = ({children, notesActiveNavigationTab, setNotesActiveNavigationTab}: Layout) => {

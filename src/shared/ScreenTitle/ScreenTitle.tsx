@@ -4,7 +4,7 @@ type ScreenTitle = {
     title: string;
 }
 
-const ScreenTitle = ({ title }: ScreenTitle) => {
+const ScreenTitle = ({ title = 'Your notes' }: ScreenTitle) => {
   return (
     <div className={styles.screenTitle}>{title}</div>
   )

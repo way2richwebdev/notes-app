@@ -1,10 +1,15 @@
 import styles from './Breadcrumbs.module.scss'
 
-const Breadcrumbs = () => {
+type Breadcrumbs = {
+  breadcrumbs: string[]
+}
+
+const Breadcrumbs = ({ breadcrumbs }: Breadcrumbs) => {
   return (
     <div className={styles.breadcrumbs}>
-      <div className={styles.breadcrumbsItem}>Workspace</div>
-      <div className={styles.breadcrumbsItem}>All notes</div>
+      {breadcrumbs.map((el) => (
+        <div key={el} className={styles.breadcrumbsItem}>{el}</div>
+      ))}
     </div>
   )
 }

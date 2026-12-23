@@ -12,7 +12,7 @@ const Workspace = () => {
         <div className="screenWrapper">
             <div className="container">
                 <div className="screenContent">
-                    <WorkspaceScreen />
+                    <WorkspaceScreen notesActiveNavigationTab={notesActiveNavigationTab}/>
                 </div>
             </div>
         </div>
