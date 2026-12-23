@@ -1,10 +1,9 @@
-import styles from './Workspace.module.scss'
 import Breadcrumbs from "../../shared/Breadcrumbs/Breadcrumbs"
 import ScreenTitle from '../../shared/ScreenTitle/ScreenTitle'
 import ScreenDescription from '../../shared/ScreenDescription/ScreenDescription'
 import NotesList from './components/NotesList/NotesList'
 
-const Workspace = () => {
+const WorkspaceScreen = () => {
   return (
     <div className="screenWrapper">
       <div className="container">
@@ -21,4 +20,4 @@ const Workspace = () => {
   )
 }
 
-export default Workspace
+export default WorkspaceScreen
